@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these simulation assets in your research, please cite this repository."
+title: "robotshub Simulation Assets"
+type: software
+authors:
+  - family-names: "Kang"
+    given-names: "Bo"
+    affiliation: "robotshub"
+repository-code: "https://github.com/robots-hub/simulation-assets"
+url: "https://github.com/robots-hub/simulation-assets"
+keywords:
+  - robotics
+  - simulation
+  - mujoco
+  - robotic manipulation
+  - digital assets
