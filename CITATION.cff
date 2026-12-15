@@ -1,7 +1,14 @@
 cff-version: 1.2.0
-message: "If you use these simulation assets in your research, please cite this repository."
+message: >-
+  If you use these simulation assets in your research, please cite this
+  repository. Report the Git commit and scene preset in your methods section.
 title: "robotshub Simulation Assets"
 type: software
+date-released: "2026-12-15"
+abstract: >-
+  Python generators for reusable MuJoCo objects and scenes. The marker
+  sorting scene models square markers, a slotted organizer and a work
+  surface. It can run on its own or be added to a robot model.
 authors:
   - family-names: "Kang"
     given-names: "Bo"
@@ -11,6 +18,7 @@ url: "https://github.com/robots-hub/simulation-assets"
 keywords:
   - robotics
   - simulation
-  - mujoco
+  - MuJoCo
+  - MJCF
   - robotic manipulation
   - digital assets

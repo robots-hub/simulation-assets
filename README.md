@@ -31,10 +31,31 @@ data = initial(model)
 
 To add the tabletop to a robot, call `populate(root, config)` on an MJCF root with compiler angles in radians and the same base elements as [build](simulation_assets/scenes/marker_sort/scene.py). Pass the returned texture dictionary to MuJoCo. The caller supplies the robot, its actuators and its initial joint configuration. The [object generator](simulation_assets/objects/markers.py) accepts dimensions in millimetres and masses in grams. MJCF output uses SI units.
 
-See [LICENSE](LICENSE) for documentation and illustrations. No software license is granted by that document.
+## Licenses
+
+| Material | License |
+|---|---|
+| Python code, generators, tests and code examples | [Apache-2.0](LICENSES/Apache-2.0.txt) |
+| Original models, scenes, presets and textures, including those in exports | [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt) |
+| Tutorial text and supplied illustrations, including `preview.png` and `drops.gif` | [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt) |
+
+Apache-2.0 covers the generator code. CC BY-NC-SA 4.0 covers the original asset content, including presets embedded in the code. Robot models you add retain their own licenses.
+
+For commercial use of the assets, contact the rights holder for separate permission. See [LICENSE](LICENSE) for details and a sample credit. The research citation below is optional.
 
 ## Citation
 
 **Author**  Bo Kang · [robotshub](https://github.com/robots-hub)
 
-If you use these assets in your research, please cite [robotshub Simulation Assets](CITATION.cff). For reproducibility, include the commit you used and the scene preset, such as `marker_sort/drops`. If you changed the preset, share the exported `scene.json` with your results.
+If you use these simulation assets in your research, please cite [robotshub Simulation Assets](CITATION.cff).
+
+```bibtex
+@misc{kang2026simulation,
+  author       = {Kang, Bo},
+  title        = {{robotshub Simulation Assets}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/robots-hub/simulation-assets}}
+}
+```
+
+For reproducibility, report the Git commit and scene preset (e.g., `marker_sort/drops`) in your methods section. If you changed the preset, share the exported `scene.json` with your results.

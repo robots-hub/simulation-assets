@@ -20,7 +20,11 @@ python -m simulation_assets.scenes.marker_sort --preset single
 | [drops](configs/drops.json) | 5 列 3 行，7 支已就位。蓝笔对正方孔，紫笔转 45°，红笔正对隔条 |
 | [turn15](configs/turn15.json) | 单笔转 15° 后从 9 号孔上方释放，用于比较不同仿真步长 |
 
-在 `out/<配置名>/` 下可以找到初始场景 `scene.xml`、配套贴图、完整参数 `scene.json` 和仿真半秒后的 `state.json`。复制 XML 时请同时复制贴图。运行下面的命令可以从导出的配置生成另一套布局。
+在 `out/<配置名>/` 下可以找到初始场景 `scene.xml`、配套贴图、完整参数 `scene.json` 和仿真半秒后的 `state.json`。复制 XML 时请同时复制贴图。
+
+导出文件中的原创模型、场景配置和贴图采用 [CC BY-NC-SA 4.0](../../../LICENSES/CC-BY-NC-SA-4.0.txt)。该许可仅允许非商业使用。分享时请署名、附上许可链接并注明改动。分发改编作品时，请按相同或兼容的许可授权。署名示例见 [LICENSE](../../../LICENSE)。
+
+运行下面的命令可以从导出的配置生成另一套布局。
 
 ```bash
 python -m simulation_assets.scenes.marker_sort --config out/default/scene.json --seed 13 --movable --out out/variant

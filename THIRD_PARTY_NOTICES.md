@@ -6,4 +6,4 @@
 - NVIDIA，[RoboLab 白板笔模型](https://github.com/NVlabs/RoboLab/blob/364f1b8888b6e15f45a87bc918f815cc5ac845ab/assets/objects/ycb/dry_erase_marker.usd)。
 - Todorov、Erez 和 Tassa，[MuJoCo: A physics engine for model-based control](https://doi.org/10.1109/IROS.2012.6386109)，IROS 2012。
 
-仓库未收录第三方模型、照片或视频。文档与自制图示的许可范围见 [LICENSE](LICENSE)。
+仓库未收录第三方模型、照片或视频。第三方资料和依赖软件沿用各自的许可。本仓库的授权范围见 [LICENSE](LICENSE)。
